@@ -1,0 +1,7 @@
+name: Test self-hosted runner
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: self-hosted
+    steps:
+      - run: echo "Hello from self-hosted runner!"
